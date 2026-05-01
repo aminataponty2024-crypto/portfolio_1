@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Aminata Ndiaye</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+     <nav class="fixed w-full z-50 glass py-4">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <div class="text-2xl font-bold text-cyan">Aminata Ndiaye</div>
+            <div class="hidden md:flex space-x-8 font-medium">
+                <a href="index.html" class="hover:text-cyan transition">Accueil</a>
+                <a href="competence.html" class="hover:text-cyan transition">Compétence</a>
+                <a href="projet.html" class="hover:text-cyan transition">Projet</a>
+                <a href="contact.html" class="hover:text-cyan transition">Contact</a>
+            </div>
+            
+        </div>
+    </nav>
+
+    <header class="header-section">
+        <span class="badge">Contact</span>
+        <h1>Parlons de votre projet</h1>
+        <p class="subtitle">Choisissez l'option qui vous convient le mieux pour me contacter.</p>
+    </header>
+
+    <!-- Infos rapides -->
+    <div class="quick-contact">
+        <a href="https://wa.me/221707970894" class="info-pill" target="_blank">
+            <i class="fab fa-whatsapp"></i> 70 797 08 94
+        </a>
+        <a href="mailto:aminataponty2024@gmail.com" class="info-pill">
+            <i class="far fa-envelope"></i> aminataponty2024@gmail.com
+        </a>
+    </div>
+
+    <main class="forms-container">
+        
+        <!-- FORMULAIRE 1 : DEMANDE DE PROJET -->
+        <section class="contact-box">
+            <div class="box-header">
+                <h2>🚀 Demande de Projet</h2>
+                <p>Vous avez une idée en tête ? Décrivez-la brièvement pour que nous puissions en discuter.</p>
+            </div>
+            <form action="#">
+                <div class="input-group">
+                    <i class="fas fa-user"></i>
+                    <input type="text" placeholder="Nom ou Entreprise" required>
+                </div>
+                <div class="input-group">
+                    <i class="fas fa-tasks"></i>
+                    <select required style="color: #8b949e;">
+                        <option value="" disabled selected>Type de projet</option>
+                        <option value="web">Développement Web</option>
+                        <option value="iot">Système IoT / Arduino</option>
+                        <option value="cyber">Audit Cybersécurité</option>
+                        <option value="other">Autre service</option>
+                    </select>
+                </div>
+                <div class="input-group">
+                    <i class="fas fa-wallet"></i>
+                    <input type="text" placeholder="Budget approximatif (optionnel)">
+                </div>
+                <div class="input-group textarea-group">
+                    <i class="fas fa-lightbulb"></i>
+                    <textarea rows="5" placeholder="Détails de votre besoin..."></textarea>
+                </div>
+                <button type="submit" class="btn-submit">
+                    Lancer le projet <i class="fas fa-rocket"></i>
+                </button>
+            </form>
+        </section>
+
+        <!-- FORMULAIRE 2 : MESSAGE SIMPLE -->
+        <section class="contact-box">
+            <div class="box-header">
+                <h2>💬 Envoyer un message</h2>
+                <p>Pour une question simple, une salutation ou une demande d'information générale.</p>
+            </div>
+            <form action="#">
+                <div class="input-group">
+                    <i class="fas fa-user"></i>
+                    <input type="text" placeholder="Votre nom" required>
+                </div>
+                <div class="input-group">
+                    <i class="fas fa-envelope"></i>
+                    <input type="email" placeholder="Votre email" required>
+                </div>
+                <div class="input-group">
+                    <i class="fas fa-pen"></i>
+                    <input type="text" placeholder="Objet">
+                </div>
+                <div class="input-group textarea-group">
+                    <i class="fas fa-comment-dots"></i>
+                    <textarea rows="5" placeholder="Votre message..."></textarea>
+                </div>
+                <button type="submit" class="btn-submit">
+                    Envoyer <i class="fas fa-paper-plane"></i>
+                </button>
+            </form>
+        </section>
+
+    </main>
+
+    <section class="navigation-footer-section">
+    <div class="nav-footer-container">
+        <h2 class="nav-footer-title">Navigation</h2>
+        <div class="nav-footer-list">
+            <a href="index.html" class="nav-footer-item">Accueil</a>
+            <a href="competence.html" class="nav-footer-item">Compétence</a>
+            <a href="projet.html" class="nav-footer-item">Projet</a>
+            <a href="contact.html" class="nav-footer-item">Contact</a>
+        </div>
+    </div>
+</section>
+
+
+    <footer>
+        <p>&copy; 2024 Aminata Ndiaye • Étudiante en Génie Logiciel et Réseaux</p>
+    </footer>
+
+</body>
+</html>

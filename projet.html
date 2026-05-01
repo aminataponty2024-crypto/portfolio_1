@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mes Projets | Aminata Ndiaye</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+   
+</head>
+<body>
+ <nav class="fixed w-full z-50 glass py-4">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <div class="text-2xl font-bold text-cyan">Aminata Ndiaye</div>
+            <div class="hidden md:flex space-x-8 font-medium">
+                <a href="index.html" class="hover:text-cyan transition">Accueil</a>
+                <a href="competence.html" class="hover:text-cyan transition">Compétence</a>
+                <a href="projet.html" class="hover:text-cyan transition">Projet</a>
+                <a href="contact.html" class="hover:text-cyan transition">Contact</a>
+            </div>
+            
+        </div>
+    </nav>
+
+    <header class="header-section">
+        <span class="badge">Mes Réalisations</span>
+        <h1>Mes projets</h1>
+        <p class="subtitle">Des projets réalisés à l'ESTM et à l'UNCHK. Chaque projet représente une étape de mon apprentissage.</p>
+    </header>
+
+    <!-- Section Recherche et Filtre -->
+    <section class="search-section">
+        <div class="search-title">🔍 Rechercher un projet</div>
+        <div class="search-container">
+            <input type="text" class="search-input" placeholder="Ex : Arduino, PHP, C...">
+            <button class="btn-search">Rechercher</button>
+        </div>
+        <div class="filter-tags">
+            <a href="#" class="tag active">Tous</a>
+            <a href="#" class="tag">Langage C</a>
+            <a href="#" class="tag">PHP</a>
+            <a href="#" class="tag">HTML/CSS</a>
+            <a href="#" class="tag">Cybersécurité</a>
+            <a href="#" class="tag">Arduino/IoT</a>
+        </div>
+    </section>
+
+    <!-- Grille des Projets -->
+    <section class="projects-grid">
+        
+        <!-- Projet : Poubelle Intelligente -->
+        <article class="project-card">
+            <div class="project-img">
+                <img src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&q=80&w=500" alt="Poubelle Intelligente">
+            </div>
+            <div class="project-content">
+                <span class="project-category">Système Embarqué</span>
+                <h3 class="project-title">Poubelle Intelligente</h3>
+                <p class="project-desc">Système autonome d'ouverture de couvercle par détection de mouvement (capteur ultrason) avec Arduino.</p>
+                <div class="tech-stack">
+                    <span class="tech-badge">Arduino</span>
+                    <span class="tech-badge">C++</span>
+                    <span class="tech-badge">IoT</span>
+                </div>
+            </div>
+        </article>
+
+        <!-- Projet : Répertoire Téléphonique -->
+        <article class="project-card">
+            <div class="project-img">
+                <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&q=80&w=500" alt="Répertoire Téléphonique">
+            </div>
+            <div class="project-content">
+                <span class="project-category">Logiciel</span>
+                <h3 class="project-title">Répertoire Téléphonique</h3>
+                <p class="project-desc">Gestionnaire de contacts développé en langage C permettant le stockage persistant dans des fichiers.</p>
+                <div class="tech-stack">
+                    <span class="tech-badge">Langage C</span>
+                    <span class="tech-badge">Structures</span>
+                    <span class="tech-badge">Gestion Fichiers</span>
+                </div>
+            </div>
+        </article>
+
+        <!-- Projet : Portfolio -->
+        <article class="project-card">
+            <div class="project-img">
+                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=500" alt="E-Portfolio">
+            </div>
+            <div class="project-content">
+                <span class="project-category">Développement Web</span>
+                <h3 class="project-title">Mon E-Portfolio</h3>
+                <p class="project-desc">Site vitrine personnel présentant mes compétences en développement web et cybersécurité.</p>
+                <div class="tech-stack">
+                    <span class="tech-badge">HTML5</span>
+                    <span class="tech-badge">CSS3</span>
+                    <span class="tech-badge">Responsive</span>
+                </div>
+            </div>
+        </article>
+
+        <!-- Projet : Robotique -->
+        <article class="project-card">
+            <div class="project-img">
+                <img src="https://images.unsplash.com/photo-1589254065878-42c9da997008?auto=format&fit=crop&q=80&w=500" alt="Robotique">
+            </div>
+            <div class="project-content">
+                <span class="project-category">Robotique</span>
+                <h3 class="project-title">Robot Éviteur d'Obstacles</h3>
+                <p class="project-desc">Mini-robot capable de naviguer de manière autonome dans un environnement encombré.</p>
+                <div class="tech-stack">
+                    <span class="tech-badge">Arduino</span>
+                    <span class="tech-badge">Électronique</span>
+                </div>
+            </div>
+        </article>
+
+
+    </section>
+
+       <section class="navigation-footer-section">
+    <div class="nav-footer-container">
+        <h2 class="nav-footer-title">Navigation</h2>
+        <div class="nav-footer-list">
+            <a href="index.html" class="nav-footer-item">Accueil</a>
+            <a href="competence.html" class="nav-footer-item">competence</a>
+            <a href="projet.html" class="nav-footer-item">Projet</a>
+            <a href="contact.html" class="nav-footer-item">Contact</a>
+        </div>
+    </div>
+</section>
+
+
+    <footer>
+        <p>&copy; 2024 Aminata Ndiaye • Étudiante en Génie Logiciel et Réseaux</p>
+    </footer>
+
+</body>
+</html>
